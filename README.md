@@ -6,8 +6,8 @@ and extended with room membership management.
 
 | | |
 | --- | --- |
-| **Student** | _First Last_ <!-- TODO: fill in your name --> |
-| **Class** | _Class_ <!-- TODO: fill in your class --> |
+| **Student** | Мартин Петков (Martin Petkov) |
+| **Class** | 12г |
 | **Exam instructions** | [docs/05.Working-with-Legacy-Code-Exam.docx](docs/05.Working-with-Legacy-Code-Exam.docx) |
 
 ## Requirements
