@@ -11,7 +11,6 @@ namespace ChatRoom.Data
             : base(options)
         {
             this.seedDb = seedDb;
-            this.Database.EnsureCreated();
         }
 
         public DbSet<ChatRoom> ChatRooms { get; set; }

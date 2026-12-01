@@ -1,9 +1,11 @@
 ﻿using System.Threading.Tasks;
 
+using ChatRoom.Services.Models.Message;
+
 namespace ChatRoom.Services.Contracts
 {
     public interface IMessageService
     {
-        // Add methods here
+        Task<int> SaveCommentAsync(int chatRoomId, string ownerId, MessageFormModel model);
     }
 }
